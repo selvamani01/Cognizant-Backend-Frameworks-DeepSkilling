@@ -1,0 +1,59 @@
+"""
+1. Request-Response Cycle
+
+Browser sends request
+↓
+URL Router (urls.py)
+↓
+View (views.py)
+↓
+Model (models.py)
+↓
+Response returned to browser
+
+Middleware sits between request and response.
+
+2. Middleware Examples
+
+SessionMiddleware:
+Manages user sessions.
+
+AuthenticationMiddleware:
+Associates authenticated users with requests.
+
+3. WSGI vs ASGI
+
+WSGI:
+Handles synchronous applications.
+Used by Django by default.
+
+ASGI:
+Handles asynchronous applications.
+Supports WebSockets and real-time applications.
+
+4. MVC vs MVT
+
+MVC:
+Model - Data
+View - User Interface
+Controller - Business Logic
+
+Django MVT:
+Model -> Model
+View -> Controller
+Template -> View
+
+5. Generated Files
+
+settings.py:
+Stores project settings.
+
+urls.py:
+Maps URLs to views.
+
+wsgi.py:
+Entry point for WSGI servers.
+
+asgi.py:
+Entry point for ASGI servers.
+"""
